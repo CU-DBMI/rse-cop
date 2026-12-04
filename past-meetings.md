@@ -8,11 +8,37 @@ This page collects recaps and presentation resources from previous Research Soft
 
 Meeting agendas are always posted in [repository issues](https://github.com/CU-DBMI/rse-cop/issues).
 
+## 11/11/26
+
+### Welcome
+
+Brief intro to RSE-CoP, field notes, and resources.
+
+### US-RSE Recap
+
+Recap about the US-RSE conference and ongoing involvement.
+
+### Thunder Talk
+
+| Name         | Team        | Dept | Presentation Title | Resources |
+| ------------ | ----------- | ---- | ------------------ | --------- |
+| Peter DeWitt | Bennett Lab | DBMI | -                  | -         |
+
+## 10/14/26
+
+### RSE-CoP Guest Talk: Jason Armbruster (AI & Research Computing)
+
+Jason Armbruster, AI & Enterprise Architecture Advisor for the University of Colorado System and Associate Deputy Director of ACCESS Support at CU Boulder, joined us as a special guest speaker. Jason works across AI governance, enterprise architecture, and research computing, helping researchers and institutions navigate emerging AI technologies. His work includes supporting national AI initiatives and developing practical workshops on AI-assisted data analysis and software development, including building data pipelines with Claude Code.
+
+[Watch the recording](https://www.youtube.com/watch?v=xfObfKYfYrg).
+
 ## 9/30/26
 
 ### RSE-CoP Guest Talk: [Quantinuum](https://www.quantinuum.com/)
 
 Several guest speakers from Quantinuum explored quantum computing and emerging quantum solutions for bioinformatics. The presentation was followed by informal discussion, brainstorming, and collaborative exploration of potential applications with the Quantinuum team.
+
+The recording is available upon request.
 
 ## 7/15/26
 
